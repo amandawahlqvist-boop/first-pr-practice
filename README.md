@@ -4,4 +4,4 @@ This is a small practice repo for learning the GitHub pull request workflow.
 
 ## What is this?
 
-A reposiotry for trying out cloning, branching, commiting, and opening a pull request.
+A repository for trying out cloning, branching, committing, and opening a pull request.
